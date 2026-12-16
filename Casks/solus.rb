@@ -1,6 +1,6 @@
 cask "solus" do
-  version "0.47.1"
-  sha256 "a3394b02a421ac52b11632a719df34565d5617af4acace795d2c9a370c6320d5"
+  version "0.48.0"
+  sha256 "f4034a1f91be8c2ec484b07e98c71619fb7371e7eead308c7bd2b82f9a095551"
 
   url "https://github.com/Ashton-Sidhu/solus/releases/download/v#{version}/Solus-#{version}-arm64.dmg"
   name "Solus"
